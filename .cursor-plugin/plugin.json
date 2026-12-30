@@ -1,7 +1,7 @@
 {
   "name": "wiv-mcp",
   "displayName": "WIV Workflow MCP",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Connect Cursor to Wiv through OAuth to manage workflows, executions, cases, spaces, integrations, datastores, dashboards, and MSP customers.",
   "author": {
     "name": "WIV.ai"

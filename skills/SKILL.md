@@ -1,11 +1,11 @@
 ---
 name: wiv-mcp-workflows
-description: Use the Wiv MCP to work with workflows, executions, cases, spaces, integrations, datastores, dashboards, and MSP customers in Cursor.
+description: Use the Wiv MCP to work with workflows, executions, cases, spaces, integrations, datastores, dashboards, and MSP customers.
 ---
 
 # WIV MCP workflows skill
 
-Use this skill when the user wants to inspect or change data in their Wiv organization from Cursor.
+Use this skill when the user wants to inspect or change data in their Wiv organization.
 
 ## When to use
 
