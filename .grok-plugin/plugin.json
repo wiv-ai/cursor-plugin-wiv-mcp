@@ -1,0 +1,17 @@
+{
+  "name": "wiv-mcp",
+  "displayName": "WIV Workflow MCP",
+  "version": "1.2.0",
+  "description": "Connect Grok to Wiv through OAuth to manage workflows, executions, cases, spaces, integrations, datastores, dashboards, and MSP customers.",
+  "author": {
+    "name": "WIV.ai",
+    "url": "https://wiv.ai"
+  },
+  "homepage": "https://docs.wiv.ai/platform/ai/mcp-server",
+  "repository": "https://github.com/wiv-ai/cursor-plugin-wiv-mcp",
+  "license": "MIT",
+  "keywords": ["wiv", "wiv mcp", "wiv workflow"],
+  "logo": "assets/logo.svg",
+  "mcpServers": "mcp.json",
+  "skills": "skills/"
+}
